@@ -1,0 +1,10 @@
+node_modules/
+.next/
+originales/
+.env*
+.vercel/
+next-env.d.ts
+*.tsbuildinfo
+
+.vercel
+.env*
