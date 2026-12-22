@@ -1,0 +1,10 @@
+.vercel
+.env*
+originales/
+direccion/
+.vscode/
+.next/
+node_modules/
+*.zip
+*.tsbuildinfo
+next-env.d.ts
